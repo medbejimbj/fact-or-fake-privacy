@@ -1,1 +1,29 @@
-{"version":0,"questions":[]}
+{
+  "version": 1,
+  "questions": [
+    {
+      "id": "r_001",
+      "family_id": "fam_n1",
+      "type": "text",
+      "question": "La tour Eiffel peut gagner plusieurs centimètres de hauteur en été.",
+      "answer": true,
+      "explanation": "Le fer se dilate sous l'effet de la chaleur : la tour peut s'allonger de plusieurs centimètres (jusqu'à une vingtaine selon les sources), puis elle reprend sa taille en hiver.",
+      "fun_fact": "La tour penche aussi légèrement du côté opposé au soleil, car la face éclairée chauffe plus vite que l'autre.",
+      "category": "science",
+      "source_url": "https://fr.wikipedia.org/wiki/Tour_Eiffel"
+    },
+    {
+      "id": "r_002",
+      "family_id": "fam_n2",
+      "type": "image",
+      "question": "Cet animal, aux pattes rayées comme celles d'un zèbre, est le plus proche parent vivant du zèbre.",
+      "answer": false,
+      "explanation": "L'okapi ressemble à un zèbre, mais son plus proche parent vivant est la girafe, avec qui il forme la famille des giraffidés.",
+      "fun_fact": "L'okapi est resté inconnu des scientifiques occidentaux jusqu'en 1901, et on l'a parfois surnommé « la licorne africaine ».",
+      "category": "science",
+      "source_url": "https://fr.wikipedia.org/wiki/Okapi",
+      "image_credit": "Photo: Daniel Jolivet / Wikimedia Commons / CC BY 2.0",
+      "image_url": "https://raw.githubusercontent.com/medbejimbj/fact-or-fake-privacy/main/remote/images/okapi.jpg"
+    }
+  ]
+}
