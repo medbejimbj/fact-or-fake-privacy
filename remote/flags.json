@@ -1,0 +1,4 @@
+{
+  "version": 1,
+  "share_rescue": { "enabled": true, "max_per_game": 1 }
+}
